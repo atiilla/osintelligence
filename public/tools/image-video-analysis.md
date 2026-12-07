@@ -279,3 +279,9 @@
   - Category: image--video-analysis
   - Tags: image--video-analysis
   - Free: true
+
+- **snapWONDERS** - https://snapwonders.com/products/browser-extension
+  - Description: Browser extension and web tool: right-click an image or video to see signs of AI generation or editing, C2PA Content Credentials and metadata; results are signals, not proof
+  - Category: image-video
+  - Tags: forensics, ai-detection, metadata, c2pa, verification, browser-extension
+  - Free: true
