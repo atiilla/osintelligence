@@ -27,3 +27,15 @@
   - Category: news-media
   - Tags: fact-checking, media-bias, analysis
   - Free: true
+
+- **ATHENA Glaux Intelligence** - https://athenaglauxintelligence.news
+  - Description: Groups world news from about 1,000 outlets into events reported by at least two independent outlets, with source links and a risk score. Pages by country, section and maritime chokepoint.
+  - Category: news-media
+  - Tags: news, aggregator, geopolitics, maritime, risk
+  - Free: true
+
+- **The Oracle Hunters** - https://theoraclehunters.com
+  - Description: Public record of forecasts made by central banks, governments and other public speakers, each checked against official data when it falls due. Scorecards per speaker and institution.
+  - Category: news-media
+  - Tags: forecasts, fact-checking, central-banks, accountability
+  - Free: true
